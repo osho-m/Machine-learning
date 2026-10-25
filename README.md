@@ -14,3 +14,16 @@ Classic scikit-learn algorithms, one notebook each.
 Saved outputs are visible on GitHub. The CSV files are not included in this repo, so add them next to the notebooks to re-run.
 
 Requirements: Python, pandas, NumPy, scikit-learn, Matplotlib, seaborn.
+
+## Quickstart
+
+Create a disposable environment, install the dependencies, and launch the notebooks from the repository root:
+
+```bash
+python -m venv .venv
+# Activate .venv, then:
+python -m pip install jupyterlab pandas numpy scikit-learn matplotlib seaborn
+jupyter lab
+```
+
+Open one notebook, select the environment's Python kernel, and run its cells from top to bottom.
