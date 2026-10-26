@@ -27,3 +27,9 @@ jupyter lab
 ```
 
 Open one notebook, select the environment's Python kernel, and run its cells from top to bottom.
+
+## Working with the examples
+
+The notebooks follow a familiar scikit-learn sequence: load a dataset, inspect or prepare features, split train and test data, fit a model, and review predictions and metrics. For the classification notebooks, look for confusion matrices, accuracy, F1, or classification reports. The regression notebooks calculate predicted values and use metrics such as mean squared error, mean absolute error, or R².
+
+Some examples scale features before fitting KNN or support-vector classifiers. Re-run the preprocessing cells before model cells so training and prediction use the same transformation.
