@@ -33,3 +33,9 @@ Open one notebook, select the environment's Python kernel, and run its cells fro
 The notebooks follow a familiar scikit-learn sequence: load a dataset, inspect or prepare features, split train and test data, fit a model, and review predictions and metrics. For the classification notebooks, look for confusion matrices, accuracy, F1, or classification reports. The regression notebooks calculate predicted values and use metrics such as mean squared error, mean absolute error, or R².
 
 Some examples scale features before fitting KNN or support-vector classifiers. Re-run the preprocessing cells before model cells so training and prediction use the same transformation.
+
+## Data and reproducibility
+
+The CSV names in the table are loaded as relative paths, so keep each file next to its notebook unless you update the corresponding `read_csv` call. The decision-tree example differs by loading scikit-learn's built-in breast-cancer dataset.
+
+Several notebooks use a train/test split without a fixed random seed. Metrics and plots can therefore differ between runs even with the same data. Record the dataset version, package versions, and any split settings when comparing results.
