@@ -39,3 +39,7 @@ Some examples scale features before fitting KNN or support-vector classifiers. R
 The CSV names in the table are loaded as relative paths, so keep each file next to its notebook unless you update the corresponding `read_csv` call. The decision-tree example differs by loading scikit-learn's built-in breast-cancer dataset.
 
 Several notebooks use a train/test split without a fixed random seed. Metrics and plots can therefore differ between runs even with the same data. Record the dataset version, package versions, and any split settings when comparing results.
+
+## Use these as learning examples
+
+These notebooks are compact demonstrations of classic algorithms, not deployment-ready models. Validate data quality, feature handling, fairness, and performance independently before adapting an example to a real decision. In particular, do not treat the breast-cancer classifier or social-network-ad predictions as medical, hiring, credit, or other high-impact guidance.
