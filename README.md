@@ -40,6 +40,6 @@ The CSV names in the table are loaded as relative paths, so keep each file next 
 
 Several notebooks use a train/test split without a fixed random seed. Metrics and plots can therefore differ between runs even with the same data. Record the dataset version, package versions, and any split settings when comparing results.
 
-## Use these as learning examples
+## Choosing a value for k
 
-These notebooks are compact demonstrations of classic algorithms, not deployment-ready models. Validate data quality, feature handling, fairness, and performance independently before adapting an example to a real decision. In particular, do not treat the breast-cancer classifier or social-network-ad predictions as medical, hiring, credit, or other high-impact guidance.
+The KNN notebook checks several neighbour counts against the same test set. If you use the plot to pick a value for k, the best score can be optimistic. Try choosing k by cross-validation on the training data, then score the chosen model once on the held-out test set.
