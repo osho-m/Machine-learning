@@ -1,6 +1,6 @@
 # Machine-learning
 
-Classic scikit-learn algorithms, one notebook each.
+To start without a CSV, open the [decision tree notebook](Decison%20tree.ipynb). It loads the feature names and labels from scikit-learn and limits the tree to five levels of splits.
 
 | Notebook | Algorithm | Data |
 | --- | --- | --- |
@@ -28,11 +28,18 @@ jupyter lab
 
 Open one notebook, select the environment's Python kernel, and run its cells from top to bottom.
 
-## Working with the examples
+## Reading the results
 
-The notebooks follow a familiar scikit-learn sequence: load a dataset, inspect or prepare features, split train and test data, fit a model, and review predictions and metrics. For the classification notebooks, look for confusion matrices, accuracy, F1, or classification reports. The regression notebooks calculate predicted values and use metrics such as mean squared error, mean absolute error, or R².
+The decision tree's report spells both labels by hand. To check the class order against the dataset, run this after the prediction cells.
 
-Some examples scale features before fitting KNN or support-vector classifiers. Re-run the preprocessing cells before model cells so training and prediction use the same transformation.
+```python
+from sklearn.metrics import classification_report
+
+print(classification_report(y_test, predictions, labels=model.classes_,
+                            target_names=data["target_names"][model.classes_]))
+```
+
+For the other examples, see [how the two regression splits differ](docs/regression.md) and [how to keep the SVC test set on the training scale](docs/svc.md).
 
 ## Data and reproducibility
 
