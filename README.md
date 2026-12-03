@@ -1,1 +1,16 @@
 # Machine-learning
+
+Classic scikit-learn algorithms, one notebook each.
+
+| Notebook | Algorithm | Data |
+| --- | --- | --- |
+| [Simple linear regression](Simple%20linear%20regression.ipynb) | Linear regression | `USA_Housing.csv` |
+| [Multiple linear regression](multiple%20linear%20regression.ipynb) | Linear regression, several features | `FuelConsumption.csv` |
+| [Logistic regression](Logistic%20Regression.ipynb) | Logistic regression | `titanic.csv` |
+| [K-nearest neighbours](K_N_N.ipynb) | KNN with feature scaling | `diabetes.csv` |
+| [Decision tree](Decison%20tree.ipynb) | Decision tree classifier | scikit-learn breast cancer dataset |
+| [Support vector classifier](support%20vector%20classifier.ipynb) | SVC with feature scaling | `Social_Network_Ads.csv` |
+
+Saved outputs are visible on GitHub. The CSV files are not included in this repo, so add them next to the notebooks to re-run.
+
+Requirements: Python, pandas, NumPy, scikit-learn, Matplotlib, seaborn.
